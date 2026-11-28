@@ -1,0 +1,85 @@
+---
+// One Google AdSense display unit with an "Advertisement" label.
+//
+// The AdSense loader is already in BaseLayout's <head>; this component only
+// adds the <ins> and asks AdSense to fill it, once per <ins>.
+//
+// The ad sits in a <template> and is put on the page by the small script
+// below as soon as the browser reaches it:
+// - normally right here, where the component is used;
+// - with `anchor`, inside the element marked data-ad-anchor="<name>" instead
+//   (the pattern text gets that marker from src/lib/rehype-ad-anchor.mjs).
+//   If the marker isn't there, no ad is shown.
+// The site has no client-side navigation, so every page view runs this anew.
+interface Props {
+  // Name of the placement, e.g. "pattern-after-intro".
+  name: string;
+  // AdSense ad unit ID (data-ad-slot).
+  slot: string;
+  anchor?: boolean;
+}
+
+const { name, slot, anchor = false } = Astro.props;
+---
+
+<template data-ad-template={name}>
+  <div class="ad-slot" data-ad-name={name}>
+    <p class="ad-label">Advertisement</p>
+    <ins
+      class="adsbygoogle"
+      style="display:block"
+      data-ad-client="ca-pub-5751441964258405"
+      data-ad-slot={slot}
+      data-ad-format="auto"
+      data-full-width-responsive="true"></ins>
+  </div>
+</template>
+<script is:inline define:vars={{ name, anchor }}>
+  const template = document.currentScript.previousElementSibling;
+  const target = anchor ? document.querySelector(`[data-ad-anchor="${name}"]`) : template.parentNode;
+  if (target) {
+    const ad = template.content.firstElementChild.cloneNode(true);
+    if (anchor) target.append(ad);
+    else template.after(ad);
+    const ins = ad.querySelector('ins.adsbygoogle');
+    if (!ins.dataset.adPushed) {
+      ins.dataset.adPushed = 'true';
+      (window.adsbygoogle = window.adsbygoogle || []).push({});
+    }
+  }
+  template.remove();
+</script>
+
+<style>
+  /* Clearly set apart from the pattern: rules above and below, and enough room
+     that the ad stays ~150px from photos, links, videos, tickable rounds and
+     the comment box (AdSense policy against accidental clicks). */
+  .ad-slot {
+    clear: both;
+    margin-block: var(--ad-space-above, 112px) var(--ad-space-below, 96px);
+    padding-block: 12px 16px;
+    border-block: 1px solid var(--line);
+  }
+  .ad-label {
+    margin: 0 0 10px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--muted);
+  }
+  /* Room for the ad before it loads, so the page doesn't jump. */
+  .adsbygoogle {
+    min-height: 280px;
+  }
+  @media (min-width: 768px) {
+    .adsbygoogle {
+      min-height: 250px;
+    }
+  }
+  /* AdSense marks slots it couldn't fill; hide those completely. */
+  .ad-slot:has(ins[data-ad-status='unfilled']) {
+    display: none;
+  }
+</style>

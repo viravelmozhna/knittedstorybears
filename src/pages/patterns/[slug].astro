@@ -5,6 +5,7 @@ import PatternCard from '../../components/PatternCard.astro';
 import Difficulty from '../../components/Difficulty.astro';
 import Icon from '../../components/Icon.astro';
 import Comments from '../../components/Comments.astro';
+import AdSlot from '../../components/AdSlot.astro';
 import { getPatterns, formatDate, type Pattern } from '../../lib/patterns';
 import { groupsOf } from '../../lib/groups';
 import { SITE } from '../../site.config';
@@ -204,6 +205,9 @@ const jsonLd = {
         <div class="prose" id="pattern-text">
           <Content />
         </div>
+        <!-- Ads: one after the intro (inside the pattern text, see rehype-ad-anchor.mjs), one above the comments. -->
+        <AdSlot name="pattern-after-intro" slot="3419096054" anchor />
+        <AdSlot name="pattern-before-comments" slot="6993564890" />
         <Comments slug={pattern.id} url={pageUrl} />
       </div>
     </div>
@@ -462,10 +466,18 @@ const jsonLd = {
   }
 
   .layout {
+    --layout-gap: clamp(32px, 5vw, 64px);
     display: grid;
     grid-template-columns: minmax(0, 1fr) 360px;
-    gap: clamp(32px, 5vw, 64px);
+    gap: var(--layout-gap);
     align-items: start;
+  }
+  /* While the sidebar (Pin it, Buy the PDF, checklists) sits beside the text,
+     keep ads ~150px away from it too. */
+  @media (min-width: 961px) {
+    .content :global(.ad-slot) {
+      margin-inline-end: calc(152px - var(--layout-gap));
+    }
   }
   .side {
     grid-column: 2;
