@@ -6,6 +6,7 @@ date: 2019-12-28
 cover: "/images/patterns/christmas-tree-ornaments-crochet-house/01.jpg"
 coverAlt: "Crocheted gingerbread house Christmas ornament"
 pinImage: "/images/patterns/christmas-tree-ornaments-crochet-house/26.jpg"
+pdfUrl: "https://www.etsy.com/de-en/listing/4628916338/gingerbread-house-crochet-pattern"
 tags: ["Christmas tree ornaments","Crochet house","Crochet patterns"]
 difficulty: easy
 yarn: "Sport weight in brown, cream and red, plus gold metallic"
