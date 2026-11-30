@@ -2,24 +2,103 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PatternCard from '../../components/PatternCard.astro';
 import { getPatterns } from '../../lib/patterns';
+import { SHOP_PATTERNS } from '../../data/shop';
 
 const patterns = await getPatterns();
+const paid = SHOP_PATTERNS;
+const filters = [
+  { value: 'all', label: 'All', count: patterns.length + paid.length },
+  { value: 'free', label: 'Free', count: patterns.length },
+  { value: 'paid', label: 'Paid PDFs', count: paid.length },
+];
 ---
 
-<BaseLayout title="All free patterns" description="Browse every free crochet pattern on the blog.">
+<BaseLayout
+  title="All patterns"
+  description="Browse every crochet pattern: free patterns on the blog and printable PDF patterns from the Etsy shop."
+>
   <section class="section">
     <div class="wrap">
-      <p class="eyebrow">{patterns.length} free patterns</p>
+      <p class="eyebrow">{patterns.length} free patterns · {paid.length} paid PDFs</p>
       <h1>All patterns</h1>
+
+      <!-- Shown by the script below; without JavaScript every pattern is listed. -->
+      <div class="filter" role="group" aria-label="Show patterns" data-filter hidden>
+        {
+          filters.map((f) => (
+            <button type="button" data-value={f.value} aria-pressed={f.value === 'all' ? 'true' : 'false'}>
+              {f.label} <span class="count">{f.count}</span>
+            </button>
+          ))
+        }
+      </div>
+
       <div class="card-grid">
-        {patterns.map((p, i) => <PatternCard pattern={p} eager={i < 3} />)}
+        {paid.map((s, i) => <PatternCard shop={s} eager={i < 3} />)}
+        {patterns.map((p, i) => <PatternCard pattern={p} eager={paid.length + i < 3} />)}
       </div>
     </div>
   </section>
 </BaseLayout>
 
+<script>
+  const filter = document.querySelector<HTMLElement>('[data-filter]')!;
+  const buttons = [...filter.querySelectorAll<HTMLButtonElement>('button')];
+  const cards = [...document.querySelectorAll<HTMLElement>('.card-grid > .card')];
+
+  function show(value: string) {
+    for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.value === value));
+    for (const c of cards) c.hidden = value !== 'all' && c.dataset.kind !== value;
+    const url = new URL(location.href);
+    if (value === 'all') url.searchParams.delete('show');
+    else url.searchParams.set('show', value);
+    history.replaceState(null, '', url);
+  }
+
+  for (const b of buttons) b.addEventListener('click', () => show(b.dataset.value!));
+  filter.hidden = false;
+  // /patterns/?show=paid (or free) opens with that filter on.
+  const start = new URLSearchParams(location.search).get('show');
+  if (start && buttons.some((b) => b.dataset.value === start)) show(start);
+</script>
+
 <style>
+  .filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+  }
+  .filter button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+    padding: 0.5em 1.05em;
+    border: 2px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    font-weight: 700;
+    font-size: 0.92rem;
+    cursor: pointer;
+  }
+  .filter button:hover {
+    border-color: var(--accent);
+  }
+  .filter button[aria-pressed='true'] {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-ink);
+  }
+  .count {
+    font-weight: 600;
+    opacity: 0.75;
+  }
   .card-grid {
     margin-top: 32px;
+  }
+  .card-grid > :global([hidden]) {
+    display: none;
   }
 </style>

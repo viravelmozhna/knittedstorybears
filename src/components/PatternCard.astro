@@ -1,18 +1,20 @@
 ---
 import type { Pattern } from '../lib/patterns';
+import type { ShopPattern } from '../data/shop';
 import Difficulty from './Difficulty.astro';
 
-interface Props {
-  pattern: Pattern;
-  eager?: boolean;
-}
-const { pattern, eager = false } = Astro.props;
-const { title, description, cover, difficulty } = pattern.data;
-const href = `/patterns/${pattern.id}/`;
+// A free pattern on the blog (`pattern`), or a paid one from the Etsy shop
+// (`shop`, see src/data/shop.ts), which links to its Etsy listing.
+type Props = { eager?: boolean } & ({ pattern: Pattern; shop?: never } | { shop: ShopPattern; pattern?: never });
+
+const { pattern, shop, eager = false } = Astro.props;
+const { title, description, cover, difficulty } = shop ?? pattern!.data;
+const href = shop ? shop.url : `/patterns/${pattern!.id}/`;
+const external = shop ? { target: '_blank', rel: 'noopener' } : {};
 ---
 
-<article class="card">
-  <a href={href} class="thumb" tabindex="-1" aria-hidden="true">
+<article class="card" data-kind={shop ? 'paid' : 'free'}>
+  <a href={href} class="thumb" tabindex="-1" aria-hidden="true" {...external}>
     {
       cover ? (
         <img src={cover} alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" width="600" height="600" />
@@ -22,8 +24,16 @@ const href = `/patterns/${pattern.id}/`;
     }
   </a>
   <div class="body">
-    {difficulty && <Difficulty value={difficulty} />}
-    <h3><a href={href}>{title}</a></h3>
+    <div class="meta">
+      {difficulty && <Difficulty value={difficulty} />}
+      {shop && <span class="paid">PDF pattern on Etsy</span>}
+    </div>
+    <h3>
+      <a href={href} {...external}>
+        {title}
+        {shop && <span class="visually-hidden"> (paid PDF pattern on Etsy, opens in a new tab)</span>}
+      </a>
+    </h3>
     {description && <p>{description}</p>}
   </div>
 </article>
@@ -64,6 +74,21 @@ const href = `/patterns/${pattern.id}/`;
   }
   .body {
     padding: 18px 20px 22px;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px 12px;
+  }
+  .paid {
+    padding: 0.2em 0.7em;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 0.78rem;
+    font-weight: 800;
   }
   h3 {
     font-size: 1.2rem;
