@@ -9,79 +9,82 @@ pinImage: "/images/patterns/christmas-tree-ornament-crochet-car/18.jpg"
 pdfUrl: "https://www.etsy.com/de-en/listing/4618702873/christmas-car-crochet-pattern-amigurumi"
 tags: ["Christmas tree ornaments","Crochet car","Crochet patterns"]
 difficulty: easy
-yarn: "Sport weight in red, cream, yellow, green and brown"
+yarn: "Sport weight in red (car body), cream (edging, window, stripes), yellow (lights), green (Christmas tree) and brown (wheels)"
 yarnNote: "I used Yarn and Colors Must-Have in 032 Pepper, 002 Cream, 014 Sunflower, 087 Amazon and 027 Brunet."
-hook: "2 mm"
+hook: "2.0 mm"
 materials:
-  - "Stuffing"
-  - "Sewing needle"
+  - "Fiberfill"
+  - "Yarn needle"
   - "Scissors"
-finishedSize: "7.5 cm / 3 in"
+finishedSize: "8 cm / 3 in"
 bloggerUrl: "http://www.knittedstorybears.com/2019/11/christmas-tree-ornament-crochet-car.html"
 ---
 
-The new Christmas crochet free pattern is here!
+Hang your car on the tree, give it as a gift, or make a whole little traffic jam in different colors.
 
-**With this cute small crochet car, I start publishing a series from the Christmas tree ornaments.**
+The car is approximately 3 inches (8 cm) tall when made with the materials listed. Size may vary with the yarn weight and hook size used.
 
-So, stay tuned! Don't miss!
+## Abbreviations
 
-And now let's go-to crochet this pickup!
+*This pattern is written in English using US crochet terms.*
 
-**ABBREVIATIONS**
+**ch** – chain  
+**st(s)** – stitch(es)  
+**sl st** – slip stitch  
+**sc** – single crochet  
+**hdc** – half double crochet  
+**dc** – double crochet  
+**rsc** – reverse single crochet  
+**inc** – increase (2 sc in one stitch)  
+**dec** – decrease (sc 2 sts together)
 
-*The pattern is written in English, using US terminology.*  
+**Skill level:** Easy
 
-ch - chain  
-sl st - slip stitch  
-sc - single crochet  
-hdc - half double crochet  
-dc - double crochet  
-rsc - reverse single crochet  
-inc - increase  
-*You should know how to crochet: chain, slip stitch, single crochet, increase, reverse single crochet, crochet in rows and rounds.*  
+*You should know how to:* chain, slip stitch, single crochet, half double crochet, double crochet and reverse single crochet; increase and decrease; crochet in rows.
 
-Happy crocheting!  
+## Car Body
 
-## Main detail
+*Red, cream edging · Make 2*
 
-*Crochet in red yarn.*  
 Ch 12.
 
-**ROW 1**: *start crochet in a second ch from a hook* *(pic.1)*, sc in next 11 ch *(pic.2)* \[11\]
+Row 1: Starting in the second ch from the hook (see pic. 1), sc in each of the next 11 ch [11] (see pic. 2)
 
-**ROW 2-24**: ch 1 *(pic.3)*, *turn the detail* *(pic.4)*, sc in next 11 st *(pic.5-6)* \[11\]  
+Rows 2–24: Ch 1, turn, sc in each st across [11] – 23 rows (see pics. 3–6)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-car/02.jpg)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-car/03.jpg)
 
-**ROW 25**: ch 1, *turn the detail*, sl st in next st, sc in next st, hdc in next st, dc in next 5 st, hdc in next st, sc in next st, sl st in next st *(pic.7)* \[11\]
+Row 25: Ch 1, turn, sl st in next st, sc in next st, hdc in next st, dc in next 5 sts, hdc in next st, sc in next st, sl st in next st [11] (see pic. 7)
 
-**ROW 26**: sc in next 13 st, *follow the loops of the near side row*, *see pic.8-9*! \[13\]  
+Row 26: Do not turn. Work 13 sc evenly along the side edge of the piece [13] (see pics. 8–9)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-car/04.jpg)
 
-**ROW 27**: ch 1, *turn the detail*, sc in next 12 st *(by the loops of row 26)* \[12\]
+**Tip:** Rows 27–33 build the cab. Work them only over the stitches of the row before; on Rows 27, 29, 31 and 33 the last stitch stays unworked.
 
-**ROW 28**: ch 1, *turn the detail*, dec, sc in next 10 st *(by the loops of row 27)* \[11\]
+Row 27: Ch 1, turn, sc in next 12 sts [12]
 
-**ROW 29**: ch 1, *turn the detail*, sc in next 10 st *(by the loops of row 28)* \[10\]
+Row 28: Ch 1, turn, dec, sc in next 10 sts [11]
 
-**ROW 30**: ch 1, *turn the detail*, dec, sc in next 8 st *(by the loops of row 29)* \[9\]
+Row 29: Ch 1, turn, sc in next 10 sts [10]
 
-**ROW 31**: ch 1, *turn the detail*, sc in next 8 st *(by the loops of row 30)* \[8\]
+Row 30: Ch 1, turn, dec, sc in next 8 sts [9]
 
-**ROW 32**: ch 1, *turn the detail*, dec, sc in next 6 st *(by the loops of row 31)* \[7\]
+Row 31: Ch 1, turn, sc in next 8 sts [8]
 
-**ROW 33**: ch 1, *turn the detail*, sc in next 6 st *(by the loops of row 32)* (pic.10) \[6\]  
-*Fasten off, weave in yarn ends.*  
+Row 32: Ch 1, turn, dec, sc in next 6 sts [7]
 
-Make 2 p. *(pic.11)*  
+Row 33: Ch 1, turn, sc in next 6 sts [6] (see pic. 10)
 
-Place both details together, matching up all sides.
+Fasten off and weave in the yarn ends. Make a second piece the same way (see pic. 11).
 
-Begin attaching details together with reverse sc around, using cream color yarn. *(pic.12-18)*
+## Joining
+
+*Cream · Stuff*
+
+Place both pieces together, matching all the edges. With cream yarn, join them with reverse sc all the way around (see pics. 12–18).
 
 ![](/images/patterns/christmas-tree-ornament-crochet-car/05.jpg)
 
@@ -89,142 +92,112 @@ Begin attaching details together with reverse sc around, using cream color yarn.
 
 ![](/images/patterns/christmas-tree-ornament-crochet-car/07.jpg)
 
-<a id="docs-internal-guid-7e978e30-7fff-4de3-db49-4aa122331dcf"></a>Stop in the middle of the last side, stuff the detail *(pic.19)*. Continue crochet rsc and close with rsc in first st and tie off, weave in yarn ends. *(pic.20)*  
+**Tip:** Stop halfway along the last side and stuff the body (see pic. 19).
+
+Continue in reverse sc to the end, join with a reverse sc in the first st, fasten off and weave in the yarn ends (see pic. 20).
 
 ## Window
 
-*Crochet with cream yarn.*  
+*Cream*
+
 Ch 11.
 
-**ROW 1**: *start crochet in the second ch from a hook*, sc in next 10 st \[10\]
+Row 1: Starting in the second ch from the hook, sc in each of the next 10 ch [10]
 
-**ROW 2**: ch 1, *turn the detail*, dec, sc in next 8 st \[9\]
+Row 2: Ch 1, turn, dec, sc in next 8 sts [9]
 
-**ROW 3**: ch 1, *turn the detail*, sc in next 8 st \[8\]
+Row 3: Ch 1, turn, sc in next 8 sts [8]
 
-**ROW 4**: ch 1, *turn the detail*, dec, sc in next 6 st \[7\]
+Row 4: Ch 1, turn, dec, sc in next 6 sts [7]
 
-**ROW 5**: ch 1, *turn the detail*, sc in next 6 st (pic.21) \[6\]  
+Row 5: Ch 1, turn, sc in next 6 sts [6] (see pic. 21)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-car/08.jpg)
 
-Crochet sl st in every st around the details *(pic.22-25)*. Fasten off, leave a long tail for sewing.  
+Sl st in every st around the edge of the piece (see pics. 22–25). Fasten off, leaving a long tail for sewing.
 
 ![](/images/patterns/christmas-tree-ornament-crochet-car/09.jpg)
 
-Sew the window to the main detail *(pic.26)*.  
-Embroider the stripe under the window with cream yarn *(pic.26)*.  
+Sew the window to the car body, then embroider a stripe under the window with cream yarn (see pic. 26).
 
 ## Lights
 
+*Yellow*
+
 ### Headlight
 
-*Crochet with yellow yarn.*  
-Ch 2 *(pic.27)*, 4 sc in second ch from a hook *(pic.28)*. *Fasten off, leave a long tail for sewing.*  
+Ch 2 (see pic. 27), work 4 sc in the second ch from the hook (see pic. 28). Fasten off, leaving a long tail for sewing.
 
 ![](/images/patterns/christmas-tree-ornament-crochet-car/10.jpg)
 
 ### Taillight
 
-*Crochet with yellow yarn.*  
-Ch 3. *Start crochet in the second ch from a hook (pic.29)*, sc in next 2 st *(pic.30)*. *Fasten off, leave a long tail for sewing.*  
+Ch 3. Starting in the second ch from the hook (see pic. 29), sc in each of the next 2 ch [2] (see pic. 30). Fasten off, leaving a long tail for sewing.
 
 ![](/images/patterns/christmas-tree-ornament-crochet-car/11.jpg)
 
-Sew the lights to the main detail. *(pic.31)*  
+Sew the lights to the car body (see pic. 31).
 
-## Christmas tree
+## Christmas Tree
 
-*Crochet with green yarn.*  
+*Green, cream stripes · Make 2*
+
 Ch 2.
 
-**ROW 1**: 2 sc in second ch from a hook *(pic.32-33)* \[2\]  
+Row 1: Work 2 sc in the second ch from the hook [2] (see pics. 32–33)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-car/12.jpg)
 
-**ROW 2**: ch 1 *(pic.34)*, turn the detail *(pic.35)*, sc in next 2 st *(pic.36)* \[2\]  
+Row 2: Ch 1 (see pic. 34), turn (see pic. 35), sc in each of the next 2 sts [2] (see pic. 36)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-car/13.jpg)
 
-**ROW 3**: ch 1, *turn the detail*, inc in next 2 st *(pic.37)* \[4\]
+Row 3: Ch 1, turn, inc in each of the next 2 sts [4] (see pic. 37)
 
-**ROW 4**: ch 1, *turn the detail*, sc in next 4 st \[4\]
+Row 4: Ch 1, turn, sc in next 4 sts [4]
 
-**ROW 5**: ch 1, *turn the detail*, inc in next st, sc in next 2 st, inc in next st \[6\]
+Row 5: Ch 1, turn, inc in next st, sc in next 2 sts, inc in next st [6]
 
-**ROW 6**: ch 1, *turn the detail*, sc in next 6 st \[6\]
+Row 6: Ch 1, turn, sc in next 6 sts [6]
 
-**ROW 7**: ch 1, *turn the detail*, inc in next st, sc in next 4 st, inc in next st \[8\]
+Row 7: Ch 1, turn, inc in next st, sc in next 4 sts, inc in next st [8]
 
-**ROW 8**: ch 1, *turn the detail*, sc in next 8 st \[8\]
+Row 8: Ch 1, turn, sc in next 8 sts [8]
 
-**ROW 9**: ch 1, *turn the detail*, inc in next st, sc in next 6 st, inc in next st \[10\]
+Row 9: Ch 1, turn, inc in next st, sc in next 6 sts, inc in next st [10]
 
-**ROW 10**: ch 1, *turn the detail*, sc in next 10 st \[10\]
+Row 10: Ch 1, turn, sc in next 10 sts [10]
 
-**ROW 11**: ch 1, *turn the detail*, inc in next st, sc in next 8 st, inc in next st \[12\]  
-*Fasten off, weave in yarn ends.*  
+Row 11: Ch 1, turn, inc in next st, sc in next 8 sts, inc in next st [12]
 
-Make 2 p. *(pic.38)*  
+Fasten off and weave in the yarn ends. Make a second piece the same way (see pic. 38).
 
-Place both details together, matching up all sides.
-
-Begin attaching details together with reverse sc around, using green color yarn.
-
-Stop in the middle of the last side, stuff the detail *(pic.39)*
+Place both pieces together and join them with reverse sc in green yarn. Stop halfway along the last side and stuff the tree (see pic. 39), then finish the round, join with a reverse sc in the first st, fasten off and weave in the yarn ends (see pic. 40).
 
 ![](/images/patterns/christmas-tree-ornament-crochet-car/14.jpg)
 
-Continue crochet rsc and close with rsc in first st and tie off, weave in yarn ends. *(pic.40)*
-
-Embroider the stripes on the tree with cream yarn *(pic.41)*.
-
-Sew the tree to the main detail *(pic.42)*.
+Embroider the stripes on the tree with cream yarn (see pic. 41), then sew the tree to the car body (see pic. 42).
 
 ![](/images/patterns/christmas-tree-ornament-crochet-car/15.jpg)
 
 ## Wheels
 
-*Crochet with brown yarn.*
+*Brown · Make 4*
 
-Ch 4.
-
-11 dc in fourth ch from a hook *(pic.43)*. Stop with sl st *(pic.44)*.
-
-Make 4 p. *(pic.45)*
+Ch 4. Work 11 dc in the fourth ch from the hook (see pic. 43) and join with a sl st (see pic. 44). Fasten off, leaving a long tail for sewing (see pic. 45).
 
 ![](/images/patterns/christmas-tree-ornament-crochet-car/16.jpg)
 
-Work with 2 details. Attaching them to each other with reverse sc *(pic.46-47)*.
+Place two wheels together and join them with reverse sc (see pics. 46–47). Repeat with the other two wheels.
 
-Repeat for other two details.
-
-Sew the wheels to the main detail. *(pic.48)*
+Sew the wheels to the car body (see pic. 48).
 
 ![](/images/patterns/christmas-tree-ornament-crochet-car/17.jpg)
 
-<a id="docs-internal-guid-2bb87ca3-7fff-5dc6-a03d-b022441b1bae"></a>  
+## Your ornament is ready!
 
----
+Merry crocheting! Thank you so much for choosing this pattern – I hope you enjoy making it.
 
-Share your finished toys on Instagram with **#knittedstorybears** or tag me **@knittedstorybears**  
-If you have any questions feel free to ask in comments or contact form below.  
-<a id="docs-internal-guid-2dcfbea2-7fff-5e15-8bce-84963ca890af"></a>  
+**Share your creations:** I love seeing your finished toys! Share your work in progress and finished cars on Instagram with **#knittedstorybears** and tag **@knittedstorybears**, or add a project on Ravelry: [ravelry.com/designers/vira-velmozhna](https://www.ravelry.com/designers/vira-velmozhna)
 
----
-
-<a id="docs-internal-guid-2dcfbea2-7fff-5e15-8bce-84963ca890af"></a>
-
-**My links:**
-
-FREE PATTERNS ↠ [all free patterns](/)  
-
-INSTAGRAM ↠ [https://www.instagram.com/knittedstorybears/](https://www.instagram.com/knittedstorybears/)  
-FACEBOOK ↠ [https://www.facebook.com/knittedstorybears](https://www.facebook.com/knittedstorybears)  
-
-RAVELRY ↠ [https://www.ravelry.com/designers/vira-velmozhna](https://www.ravelry.com/designers/vira-velmozhna)  
-
-YOUTUBE ↠ [https://www.youtube.com/channel/UCVf-I2z0TVqyTv17T2XSvZw?view\_as=subscriber](https://www.youtube.com/channel/UCVf-I2z0TVqyTv17T2XSvZw?view_as=subscriber)  
-<a id="docs-internal-guid-2dcfbea2-7fff-5e15-8bce-84963ca890af"></a>  
-
----
+**Questions?** If you have any questions about the pattern, email me at [vira@knittedstorybears.com](mailto:vira@knittedstorybears.com).
