@@ -1,7 +1,7 @@
 ---
 import BearMark from './BearMark.astro';
 import Icon from './Icon.astro';
-import { SITE } from '../site.config';
+import { SITE, ETSY_SHOP_URL } from '../site.config';
 
 const links = [
   { href: '/patterns/', label: 'Patterns' },
@@ -25,6 +25,9 @@ const path = Astro.url.pathname;
           </a>
         ))
       }
+      <a class="shop" href={ETSY_SHOP_URL} target="_blank" rel="noopener">
+        <Icon name="bag" size={18} /> Shop<span class="visually-hidden"> on Etsy (opens in a new tab)</span>
+      </a>
     </nav>
     <details class="menu">
       <summary aria-label="Menu"><Icon name="menu" size={24} /></summary>
@@ -36,6 +39,9 @@ const path = Astro.url.pathname;
             </a>
           ))
         }
+        <a class="shop" href={ETSY_SHOP_URL} target="_blank" rel="noopener">
+          <Icon name="bag" size={18} /> Shop on Etsy<span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
       </nav>
     </details>
   </div>
@@ -94,6 +100,20 @@ const path = Astro.url.pathname;
     background: var(--accent-soft);
     color: var(--accent);
   }
+  /* The Etsy shop: a pill, so it reads as a shop rather than another page. */
+  nav a.shop {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: 6px;
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    padding-block: 6px;
+  }
+  nav a.shop:hover {
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
   .menu {
     display: none;
   }
@@ -137,6 +157,11 @@ const path = Astro.url.pathname;
     }
     nav a {
       padding: 12px 14px;
+    }
+    nav a.shop {
+      align-self: flex-start;
+      margin: 8px 0 0;
+      padding-block: 10px;
     }
   }
 </style>

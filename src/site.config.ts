@@ -36,3 +36,6 @@ export const SITE = {
   },
   postsPerPageOnHome: 6,
 };
+
+// The main shop, linked from the header, the home page and /patterns/.
+export const ETSY_SHOP_URL = SITE.shops.find((s) => s.name === 'Etsy')!.url;

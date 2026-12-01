@@ -6,7 +6,8 @@ import Icon from '../components/Icon.astro';
 import GroupCard from '../components/GroupCard.astro';
 import { getPatterns } from '../lib/patterns';
 import { GROUPS, patternsIn } from '../lib/groups';
-import { SITE } from '../site.config';
+import { SITE, ETSY_SHOP_URL } from '../site.config';
+import { SHOP_PATTERNS } from '../data/shop';
 
 const patterns = await getPatterns();
 const [featured, ...rest] = patterns;
@@ -69,6 +70,30 @@ const groups = GROUPS.map((group) => ({
           <div class="card-grid">
             {latest.map((p) => (
               <PatternCard pattern={p} />
+            ))}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    SHOP_PATTERNS.length > 0 && (
+      <section class="section shop-band">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Printable PDFs</p>
+              <h2>From my Etsy shop</h2>
+            </div>
+            <a class="btn btn--small" href={ETSY_SHOP_URL} target="_blank" rel="noopener">
+              <Icon name="bag" size={16} /> Visit my Etsy shop
+              <span class="visually-hidden"> (opens in a new tab)</span>
+            </a>
+          </div>
+          <div class="card-grid">
+            {SHOP_PATTERNS.map((s) => (
+              <PatternCard shop={s} />
             ))}
           </div>
         </div>
@@ -164,6 +189,10 @@ const groups = GROUPS.map((group) => ({
   }
   .browse {
     background: var(--surface-2);
+  }
+  /* Etsy shop: a warm band so it stands out from the free patterns above. */
+  .shop-band {
+    background: linear-gradient(180deg, var(--accent-soft), var(--bg));
   }
   .groups {
     display: grid;

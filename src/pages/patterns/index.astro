@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PatternCard from '../../components/PatternCard.astro';
 import { getPatterns } from '../../lib/patterns';
 import { SHOP_PATTERNS } from '../../data/shop';
+import { ETSY_SHOP_URL } from '../../site.config';
 
 const patterns = await getPatterns();
 const paid = SHOP_PATTERNS;
@@ -22,15 +23,20 @@ const filters = [
       <p class="eyebrow">{patterns.length} free patterns · {paid.length} paid PDFs</p>
       <h1>All patterns</h1>
 
-      <!-- Shown by the script below; without JavaScript every pattern is listed. -->
-      <div class="filter" role="group" aria-label="Show patterns" data-filter hidden>
-        {
-          filters.map((f) => (
-            <button type="button" data-value={f.value} aria-pressed={f.value === 'all' ? 'true' : 'false'}>
-              {f.label} <span class="count">{f.count}</span>
-            </button>
-          ))
-        }
+      <div class="tools">
+        <!-- Shown by the script below; without JavaScript every pattern is listed. -->
+        <div class="filter" role="group" aria-label="Show patterns" data-filter hidden>
+          {
+            filters.map((f) => (
+              <button type="button" data-value={f.value} aria-pressed={f.value === 'all' ? 'true' : 'false'}>
+                {f.label} <span class="count">{f.count}</span>
+              </button>
+            ))
+          }
+        </div>
+        <a class="shop-link" href={ETSY_SHOP_URL} target="_blank" rel="noopener">
+          Visit my Etsy shop →<span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
       </div>
 
       <div class="card-grid">
@@ -63,11 +69,30 @@ const filters = [
 </script>
 
 <style>
+  .tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px 24px;
+    margin-top: 20px;
+  }
   .filter {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    margin-top: 20px;
+  }
+  .filter[hidden] {
+    display: none;
+  }
+  .shop-link {
+    margin-left: auto;
+    color: var(--accent);
+    font-weight: 800;
+    text-decoration: none;
+  }
+  .shop-link:hover {
+    text-decoration: underline;
   }
   .filter button {
     display: inline-flex;
