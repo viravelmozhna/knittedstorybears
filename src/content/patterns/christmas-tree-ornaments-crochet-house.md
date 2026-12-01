@@ -9,69 +9,67 @@ pinImage: "/images/patterns/christmas-tree-ornaments-crochet-house/26.jpg"
 pdfUrl: "https://www.etsy.com/de-en/listing/4628916338/gingerbread-house-crochet-pattern"
 tags: ["Christmas tree ornaments","Crochet house","Crochet patterns"]
 difficulty: easy
-yarn: "Sport weight in brown, cream and red, plus gold metallic"
-yarnNote: "I used Yarn and Colors Must-Have, and Stoff and Stil Metallic for the gold."
-hook: "2 mm"
+yarn: "Sport weight in brown (walls), cream (edging, roof, windows), red (door, window details) and gold metallic (French knots on the roof)"
+yarnNote: "I used Yarn and Colors Must-Have (brown, cream, red) and Stoff und Stil Metallic (gold)."
+hook: "2.0 mm"
 materials:
-  - "Fiberfill stuffing"
+  - "Fiberfill"
   - "Yarn needle"
   - "Scissors"
-finishedSize: "10 cm / 4 in"
+finishedSize: "11 cm / 4.25 in"
 bloggerUrl: "http://www.knittedstorybears.com/2019/12/christmas-tree-ornaments-crochet-house.html"
 ---
 
-Thank you for staying with me all this 2019 year! For crocheting follow my patterns!  
-I wish you a happy holiday and a happy new year!  
+Hang your gingerbread house on the tree, give it as a gift, or make a whole little Christmas village.
 
-Let's go! Today is a day for a crochet gingerbread house!  
+The house is approximately 4.25 inches (11 cm) tall when made with the materials listed. Size may vary with the yarn weight and hook size used.
 
-**ABBREVIATIONS**
+## Abbreviations
 
-*The pattern is written in English, using US terminology.*  
+*This pattern is written in English using US crochet terms.*
 
-ch - chain  
-sc - single crochet  
-BLO - back loops only  
-dec - decrease  
-sl st - slip stitch  
-rsc - reverse single crochet  
-dc - double crochet  
+**ch** – chain  
+**st(s)** – stitch(es)  
+**sl st** – slip stitch  
+**sc** – single crochet  
+**dc** – double crochet  
+**rsc** – reverse single crochet  
+**dec** – decrease (sc 2 sts together)  
+**BLO** – back loops only
 
-*You should know how to crochet: chain, slip stitch, single crochet, decrease, reverse single crochet, crochet in rows and rounds.*  
+**Skill level:** Easy
 
-Happy crocheting!
+*You should know how to:* chain, slip stitch, single crochet, double crochet and reverse single crochet; decrease; crochet in back loops only; crochet in rows and rounds; embroider French knots.
 
-**<a id="docs-internal-guid-e9541a33-7fff-dac4-86c9-76c3f87b5713"></a>  
-**  
+## House Walls
 
-## Main detail
-
-Crochet in brown yarn.
+*Brown, cream edging · Make 2*
 
 Ch 23.
 
-ROW 1: start crochet in the second chain from a hook (pic.1), sc in next 22 ch (pic.2) \[22\]
+Row 1: Starting in the second ch from the hook (see pic. 1), sc in each of the next 22 ch [22] (see pic. 2)
 
-ROW 2-19: ch 1 (pic.3), turn the detail (pic.4), sc in next 22 st (pic.5) \[22\]  
+Rows 2–19: Ch 1 (see pic. 3), turn (see pic. 4), sc in each st across [22] – 18 rows (see pic. 5)
 
 ![](/images/patterns/christmas-tree-ornaments-crochet-house/02.jpg)
 
-ROW 20: ch 1, turn the detail, dec, sc in next 18 st, dec \[20\] (pic.6)  
+Row 20: Ch 1, turn, dec, sc in next 18 sts, dec [20] (see pic. 6)
 
 ![](/images/patterns/christmas-tree-ornaments-crochet-house/03.jpg)
 
-ROW 21: ch 1, turn the detail, dec, sc in next 16 st, dec \[18\]
+Row 21: Ch 1, turn, dec, sc in next 16 sts, dec [18]
 
-ROW 22: ch 1, turn the detail, dec, sc in next 14 st, dec \[16\]
+Row 22: Ch 1, turn, dec, sc in next 14 sts, dec [16]
 
-ROW 23: ch 1, turn the detail, dec, sc in next 12 st, dec \[14\]  
-Fasten off, weave in yarn ends.
+Row 23: Ch 1, turn, dec, sc in next 12 sts, dec [14]
 
-Make 2 p. (pic.7)
+Fasten off and weave in the yarn ends. Make a second piece the same way (see pic. 7).
 
-Place both details together, matching up all sides.
+## Joining the Walls
 
-Begin attaching details together with reverse sc around, using cream color yarn. (pic.8-18)  
+*Cream · Stuff*
+
+Place both pieces together, matching all the edges. With cream yarn, join them with reverse sc all the way around (see pics. 8–18).
 
 ![](/images/patterns/christmas-tree-ornaments-crochet-house/04.jpg)
 
@@ -79,7 +77,9 @@ Begin attaching details together with reverse sc around, using cream color yarn.
 
 ![](/images/patterns/christmas-tree-ornaments-crochet-house/06.jpg)
 
-Stop in the middle of the last side, stuff the detail (pic.19). Continue crochet rsc and close with rsc in first st and tie off, weave in yarn ends. (pic.20-21)
+**Tip:** Stop halfway along the last side and stuff the house (see pic. 19).
+
+Continue in reverse sc to the end, join with a reverse sc in the first st, fasten off and weave in the yarn ends (see pics. 20–21).
 
 ![](/images/patterns/christmas-tree-ornaments-crochet-house/07.jpg)
 
@@ -87,27 +87,27 @@ Stop in the middle of the last side, stuff the detail (pic.19). Continue crochet
 
 ## Roof
 
-Crochet in cream yarn.
+*Cream · Make 4*
 
-Don’t count the stitches in these details, you need just to follow the pattern.
+**Note:** There’s no need to count the stitches in this piece – just follow the instructions row by row.
 
-Ch 24 (pic.22).
+Ch 24 (see pic. 22).
 
-ROW 1: start crochet in the second ch from a hook (pic.23), BLO sc in next 21 ch (pic.24)
+Row 1: Starting in the second ch from the hook (see pic. 23), sc in BLO of the next 21 ch (see pic. 24)
 
-ROW 2: ch 1 (pic.25), turn the detail (pic.26), BLO (pic.27) sc in next 20 st (pic.28)
+Row 2: Ch 1 (see pic. 25), turn (see pic. 26), sc in BLO (see pic. 27) of the next 20 sts (see pic. 28)
 
-ROW 3: ch 1 (pic.29), turn the detail, BLO sc in next 18 st (pic.30)
+Row 3: Ch 1 (see pic. 29), turn, sc in BLO of the next 18 sts (see pic. 30)
 
-ROW 4: ch 1, turn the detail, BLO sc in next 17 st
+Row 4: Ch 1, turn, sc in BLO of the next 17 sts
 
-ROW 5: ch 1, turn the detail, BLO sc in next 15 st
+Row 5: Ch 1, turn, sc in BLO of the next 15 sts
 
-ROW 6: ch 1, turn the detail, BLO sc in next 14 st
+Row 6: Ch 1, turn, sc in BLO of the next 14 sts
 
-ROW 7: ch 1, turn the detail, BLO sc in next 12 st
+Row 7: Ch 1, turn, sc in BLO of the next 12 sts
 
-ROW 8: ch 1, turn the detail, BLO sc in next 11 st  
+Row 8: Ch 1, turn, sc in BLO of the next 11 sts
 
 ![](/images/patterns/christmas-tree-ornaments-crochet-house/09.jpg)
 
@@ -115,37 +115,33 @@ ROW 8: ch 1, turn the detail, BLO sc in next 11 st
 
 ![](/images/patterns/christmas-tree-ornaments-crochet-house/11.jpg)
 
-ROW 9: ch 1, turn the detail, BLO sc in next 9 st
+Row 9: Ch 1, turn, sc in BLO of the next 9 sts
 
-ROW 10: ch 1, turn the detail, BLO sc in next 8 st
+Row 10: Ch 1, turn, sc in BLO of the next 8 sts
 
-ROW 11: ch 1, turn the detail, BLO sc in next 6 st
+Row 11: Ch 1, turn, sc in BLO of the next 6 sts
 
-ROW 12: ch 1, turn the detail, BLO sc in next 5 st
+Row 12: Ch 1, turn, sc in BLO of the next 5 sts
 
-ROW 13: ch 1, turn the detail, BLO sc in next 3 st
+Row 13: Ch 1, turn, sc in BLO of the next 3 sts
 
-ROW 14: ch 1, turn the detail, BLO sc in next 2 st (pic.31)
+Row 14: Ch 1, turn, sc in BLO of the next 2 sts (see pic. 31)
 
-ROW 15: ch 1 (pic.32), turn the detail (pic.33), work in missed stitches of every round (pic.34-35), sc in next 16 st  
+Row 15: Ch 1 (see pic. 32), turn (see pic. 33), then work along the stitches left unworked at the end of each row (see pics. 33–35): sc in the next 16 sts
 
 ![](/images/patterns/christmas-tree-ornaments-crochet-house/12.jpg)
 
 ![](/images/patterns/christmas-tree-ornaments-crochet-house/13.jpg)
 
-Fasten off, weave in yarn ends.
+Fasten off and weave in the yarn ends. Make 4 pieces in total (see pics. 36–37).
 
-Make 4 p. (pic.36-37)
+## Assembling the Roof
 
-Work with 2 details. Place them together with the last row to each other (pic.38). Attaching them with sl st following the outside loops of the stitches (pic.39-47).  
+Take two roof pieces and place them together with their last rows facing each other (see pic. 38). Join them with sl st through the outer loops of the stitches (see pics. 39–47). Fasten off and weave in the yarn ends.
 
 ![](/images/patterns/christmas-tree-ornaments-crochet-house/14.jpg)
 
-Fasten off, weave in yarn ends.
-
-Repeat for the other two details.
-
-Then attaching these two big details to each other with rsc (pic 48-49).  
+Repeat with the other two pieces. Then join the two halves of the roof to each other with reverse sc (see pics. 48–49).
 
 ![](/images/patterns/christmas-tree-ornaments-crochet-house/15.jpg)
 
@@ -155,33 +151,31 @@ Then attaching these two big details to each other with rsc (pic 48-49).
 
 ## Windows
 
-Crochet in cream yarn.
+*Cream · Make 2*
 
-Ch 7 (pic.50).
+Ch 7 (see pic. 50).
 
-ROW 1: sl st in next 6 ch \[6\] (pic.51)  
+Row 1: Starting in the second ch from the hook, sl st in each of the next 6 ch [6] (see pic. 51)
 
 ![](/images/patterns/christmas-tree-ornaments-crochet-house/18.jpg)
 
-ROW 2-6: ch 1 (pic.52), turn the detail, BLO (pic.53) sl st in next 6 st \[6\] (pic.54-55)
+Rows 2–6: Ch 1 (see pic. 52), turn, sl st in BLO (see pic. 53) of each st across [6] – 5 rows (see pics. 54–55)
 
 ![](/images/patterns/christmas-tree-ornaments-crochet-house/19.jpg)
 
-Make 2 p. (pic.56)
-
-Fasten off, weave in yarn ends.
+Fasten off and weave in the yarn ends. Make a second window the same way (see pic. 56).
 
 ![](/images/patterns/christmas-tree-ornaments-crochet-house/20.jpg)
 
 ## Door
 
-Crochet in red yarn.
+*Red*
 
-Ch 9 (pic.57).
+Ch 9 (see pic. 57).
 
-Start crochet in 4th ch from a hook. Dc in next 5 st (pic.58-59), 4 dc in next st (pic.60), continue on the other side of foundation chains (pic.61), dc in next 4 st, 2 dc in next st (pic.62), ch 1 (pic.63) \[15\]
+Starting in the fourth ch from the hook, dc in each of the next 5 ch (see pics. 58–59), work 4 dc in the last ch (see pic. 60). Continue along the other side of the foundation chain (see pic. 61): dc in each of the next 4 ch, 2 dc in the next ch (see pic. 62), ch 1 (see pic. 63) [15].
 
-Crochet rsc around the detail (pic.64).
+Work reverse sc all the way around the door (see pic. 64). Fasten off, leaving a long tail for sewing.
 
 ![](/images/patterns/christmas-tree-ornaments-crochet-house/21.jpg)
 
@@ -189,15 +183,11 @@ Crochet rsc around the detail (pic.64).
 
 ## Assembly
 
-Sew the roof to the main detail.
-
-Sew the windows. (pic.65)
-
-Sew the door.
-
-Embroider the windows with red yarn. (pic.66)
-
-Embroider several french knots on the roof. (pic.67-72)
+1. Sew the roof to the house.
+2. Sew on the windows (see pic. 65).
+3. Sew on the door.
+4. Embroider the window frames with red yarn (see pic. 66).
+5. With gold metallic yarn, embroider several French knots on the roof (see pics. 67–72).
 
 ![](/images/patterns/christmas-tree-ornaments-crochet-house/23.jpg)
 
@@ -205,24 +195,10 @@ Embroider several french knots on the roof. (pic.67-72)
 
 ![](/images/patterns/christmas-tree-ornaments-crochet-house/25.jpg)
 
----
+## Your ornament is ready!
 
-Share your finished toys on Instagram with **#knittedstorybears** or tag me **@knittedstorybears**  
-If you have any questions feel free to ask in comments or contact form below.  
-<a id="docs-internal-guid-2dcfbea2-7fff-5e15-8bce-84963ca890af"></a>  
+Merry crocheting! Thank you so much for choosing this pattern – I hope you enjoy making it.
 
----
+**Share your creations:** I love seeing your finished toys! Share your work in progress and finished houses on Instagram with **#knittedstorybears** and tag **@knittedstorybears**, or add a project on Ravelry: [ravelry.com/designers/vira-velmozhna](https://www.ravelry.com/designers/vira-velmozhna)
 
-**My links:**
-
-FREE PATTERNS ↠ [all free patterns](/)  
-
-INSTAGRAM ↠ [https://www.instagram.com/knittedstorybears/](https://www.instagram.com/knittedstorybears/)  
-FACEBOOK ↠ [https://www.facebook.com/knittedstorybears](https://www.facebook.com/knittedstorybears)  
-
-RAVELRY ↠ [https://www.ravelry.com/designers/vira-velmozhna](https://www.ravelry.com/designers/vira-velmozhna)  
-
-YOUTUBE ↠ [https://www.youtube.com/channel/UCVf-I2z0TVqyTv17T2XSvZw?view\_as=subscriber](https://www.youtube.com/channel/UCVf-I2z0TVqyTv17T2XSvZw?view_as=subscriber)  
-<a id="docs-internal-guid-2dcfbea2-7fff-5e15-8bce-84963ca890af"></a>  
-
----
+**Questions?** If you have any questions about the pattern, email me at [vira@knittedstorybears.com](mailto:vira@knittedstorybears.com).
