@@ -12,6 +12,10 @@ import { SHOP_PATTERNS } from '../data/shop';
 const patterns = await getPatterns();
 const [featured, ...rest] = patterns;
 const latest = rest.slice(0, SITE.postsPerPageOnHome);
+// Seasonal band near the top: the Christmas ornaments get a lot of searches in
+// November and December. Move it lower (or delete it) after the holidays.
+const christmasGroup = GROUPS.find((g) => g.slug === 'christmas-ornaments');
+const christmas = christmasGroup ? patternsIn(christmasGroup, patterns) : [];
 const groups = GROUPS.map((group) => ({
   group,
   count: patternsIn(group, patterns).length,
@@ -53,6 +57,29 @@ const groups = GROUPS.map((group) => ({
       }
     </div>
   </section>
+
+  {
+    christmas.length > 0 && (
+      <section class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">For your tree</p>
+              <h2>Christmas ornaments</h2>
+            </div>
+            <a class="btn btn--ghost btn--small" href="/collections/christmas-ornaments/">
+              See the collection
+            </a>
+          </div>
+          <div class="card-grid">
+            {christmas.map((p) => (
+              <PatternCard pattern={p} />
+            ))}
+          </div>
+        </div>
+      </section>
+    )
+  }
 
   {
     latest.length > 0 && (

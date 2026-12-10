@@ -1,7 +1,7 @@
 ---
 title: "Gingerbread House"
-searchTitle: "Gingerbread House Ornament – Free Crochet Pattern"
-description: "A cosy gingerbread house ornament with a touch of gold — a festive make for your Christmas tree."
+searchTitle: "Gingerbread House Crochet Ornament – Free Pattern"
+description: "A free crochet pattern for a cosy gingerbread house ornament with a touch of gold — a festive make for your Christmas tree."
 date: 2019-12-28
 cover: "/images/patterns/christmas-tree-ornaments-crochet-house/01.jpg"
 coverAlt: "Crocheted gingerbread house Christmas ornament"
@@ -20,7 +20,7 @@ finishedSize: "11 cm / 4.25 in"
 bloggerUrl: "http://www.knittedstorybears.com/2019/12/christmas-tree-ornaments-crochet-house.html"
 ---
 
-Hang your gingerbread house on the tree, give it as a gift, or make a whole little Christmas village.
+Hang your gingerbread house on the tree, give it as a gift, or make a whole little Christmas village. It pairs nicely with the [Christmas pickup truck ornament](/patterns/christmas-tree-ornament-crochet-car/), which carries a tree home to it.
 
 The house is approximately 4.25 inches (11 cm) tall when made with the materials listed. Size may vary with the yarn weight and hook size used.
 
