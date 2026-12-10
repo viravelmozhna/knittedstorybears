@@ -20,7 +20,7 @@ finishedSize: "8 cm / 3 in"
 bloggerUrl: "http://www.knittedstorybears.com/2019/11/christmas-tree-ornament-crochet-car.html"
 ---
 
-Hang your car on the tree, give it as a gift, or make a whole little traffic jam in different colors.
+Hang your car on the tree, give it as a gift, or make a whole little traffic jam in different colors. To give it somewhere to drive to, make the matching [gingerbread house ornament](/patterns/christmas-tree-ornaments-crochet-house/).
 
 The car is approximately 3 inches (8 cm) tall when made with the materials listed. Size may vary with the yarn weight and hook size used.
 

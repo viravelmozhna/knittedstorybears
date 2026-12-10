@@ -1,7 +1,7 @@
 ---
 title: "Little Red Dragon"
-searchTitle: "Little Red Dragon – Free Amigurumi Crochet Pattern"
-description: "A cheerful red dragon with golden horns -part of my Chinese horoscope amigurumi series, with lots of step-by-step photos."
+searchTitle: "Chinese Dragon Amigurumi – Free Crochet Pattern"
+description: "A free crochet pattern for a cheerful red Chinese dragon with golden horns, part of my Chinese horoscope amigurumi series, with lots of step-by-step photos."
 date: 2021-06-23
 updated: 2025-05-18
 cover: "/images/patterns/amigurumi-crochet-dragon/01.jpg"
