@@ -1,127 +1,139 @@
 ---
 title: "Scandinavian Christmas Gnome"
 searchTitle: "Gnome Ornament – Free Crochet Pattern"
-description: "A flat Scandinavian gnome ornament for your Christmas tree, worked in rows and joined with reverse single crochet."
+description: "A free crochet pattern for a flat Scandinavian gnome ornament with a curly beard — worked in rows and joined with reverse single crochet."
 date: 2019-12-18
 updated: 2019-12-23
 cover: "/images/patterns/christmas-tree-ornament-crochet-gnome/01.jpg"
 coverAlt: "Crocheted Scandinavian gnome Christmas ornament"
 pinImage: "/images/patterns/christmas-tree-ornament-crochet-gnome/37.jpg"
+pdfUrl: "https://www.etsy.com/de-en/listing/4639871873/christmas-gnome-crochet-pattern"
 tags: ["Christmas tree ornaments","Crochet gnome","Crochet patterns"]
 difficulty: easy
-yarn: "Sport weight in red, cream, yellow and grey"
-yarnNote: "I used Yarn and Colors Must-Have in Pepper, Cream, Sunflower and Shark Grey."
-hook: "2 mm"
+yarn: "Sport weight in grey (body, or red – your choice), red (hat), cream (edging, beard) and yellow (nose)"
+yarnNote: "I used Yarn and Colors Must-Have in Shark Grey, Pepper, Cream and Sunflower."
+hook: "2.0 mm"
 materials:
-  - "Fiberfill stuffing"
+  - "Fiberfill"
   - "Yarn needle"
   - "Scissors"
-finishedSize: "12.5 cm / 5 in"
+finishedSize: "13 cm / 5 in"
 bloggerUrl: "http://www.knittedstorybears.com/2019/12/christmas-tree-ornament-crochet-gnome.html"
 ---
 
-As I promised I continue to publish the free Xmas patterns for you.  
+Hang your gnome on the Christmas tree, give it as a gift, or make a whole little gnome family in grey and red. It looks right at home next to the [gingerbread house](/patterns/christmas-tree-ornaments-crochet-house/) and the [Christmas pickup truck](/patterns/christmas-tree-ornament-crochet-car/) ornaments.
 
-Are you ready to crochet more Christmas tree ornaments?  
+The gnome is approximately 5 inches (13 cm) tall when made with the materials listed. Size may vary with the yarn weight and hook size used.
 
-Let's go! Today is a day for a small cute Scandinavian gnome!  
+## Abbreviations
 
-**ABBREVIATIONS**
+*This pattern is written in English using US crochet terms.*
 
-*The pattern is written in English, using US terminology.*  
+**ch** – chain  
+**st(s)** – stitch(es)  
+**sl st** – slip stitch  
+**sc** – single crochet  
+**rsc** – reverse single crochet  
+**inc** – increase (2 sc in the same st)  
+**dec** – decrease (sc 2 sts together)  
+**rnd** – round  
+**[ ]** – number of sts at the end of the row
 
-ch - chain  
-sc - single crochet  
-inc - increase  
-dec - decrease  
-sl st - slip stitch  
-rsc - reverse single crochet  
+**Skill level:** Easy
 
-*You should know how to crochet: chain, slip stitch, single crochet, increase, decrease, reverse single crochet, crochet in rows and rounds.*  
-
-Happy crocheting!  
+*You should know how to:* chain, slip stitch, single crochet and reverse single crochet; increase and decrease; crochet in rows and in rounds.
 
 ## Body
 
-*Crochet in grey or red yarn (for your choice).*  
+*Grey or red – your choice · Make 2*
+
 Ch 9.
 
-**ROW 1**: *start crochet in a second ch from a hook* *(pic.1)*, sc in next 8 ch \[8\] *(pic.2)*
+Row 1: Starting in the second ch from the hook (see pic. 1), sc in each of the next 8 ch [8] (see pic. 2)
 
-**ROW 2**: ch 1 *(pic.3)*, *turn the detail* *(pic.4)*, inc in next st, sc in next 6 st, inc in next st \[10\] *(pic.5)*
+Row 2: Ch 1 (see pic. 3), turn (see pic. 4), inc, sc in next 6 sts, inc [10] (see pic. 5)
 
-**ROW 3**: ch 1, *turn the detail*, sc in next 10 st \[10\] *(pic.6)*  
+Row 3: Ch 1, turn, sc in each st across [10] (see pic. 6)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/02.jpg)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/03.jpg)
 
-**ROW 4**: ch 1, *turn the detail*, inc in next st, sc in next 8 st, inc in next st \[12\]
+Row 4: Ch 1, turn, inc, sc in next 8 sts, inc [12]
 
-**ROW 5**: ch 1, *turn the detail*, sc in next 12 st \[12\]
+Row 5: Ch 1, turn, sc in each st across [12]
 
-**ROW 6**: ch 1, *turn the detail*, inc in next st, sc in next 10 st, inc in next st \[14\]
+Row 6: Ch 1, turn, inc, sc in next 10 sts, inc [14]
 
-**ROW 7-8**: ch 1, *turn the detail*, sc in next 14 st \[14\] - *2 rows*
+Rows 7–8: Ch 1, turn, sc in each st across [14] – 2 rows
 
-**ROW 9**: ch 1, *turn the detail*, inc in next st, sc in next 12 st, inc in next st \[16\]
+Row 9: Ch 1, turn, inc, sc in next 12 sts, inc [16]
 
-**ROW 10-11**: ch 1, *turn the detail*, sc in next 16 st \[16\] - *2 rows*
+Rows 10–11: Ch 1, turn, sc in each st across [16] – 2 rows
 
-**ROW 12**: ch 1, *turn the detail*, inc in next st, sc in next 14 st, inc in next st \[18\]
+Row 12: Ch 1, turn, inc, sc in next 14 sts, inc [18]
 
-**ROW 13**: ch 1, *turn the detail*, sc in next 18 st \[18\]
+Row 13: Ch 1, turn, sc in each st across [18]
 
-**ROW 14**: ch 1, *turn the detail*, inc in next st, sc in next 16 st, inc in next st \[20\]
+Row 14: Ch 1, turn, inc, sc in next 16 sts, inc [20]
 
-**ROW 15**: ch 1, *turn the detail*, sc in next 20 st \[20\]
+Row 15: Ch 1, turn, sc in each st across [20]
 
-**ROW 16**: ch 1, *turn the detail*, inc in next st, sc in next 18 st, inc in next st \[22\]
+Row 16: Ch 1, turn, inc, sc in next 18 sts, inc [22]
 
-**ROW 17-19**: ch 1, *turn the detail*, sc in next 22 st \[22\] - *3 rows (pic.7)*
+Rows 17–19: Ch 1, turn, sc in each st across [22] – 3 rows (see pic. 7)
 
-**ROW 20**: ch 1, *turn the detail*, dec *(pic.8-9)*, sc in next 18 st, dec *(pic.10-11)* \[20\]
+Row 20: Ch 1, turn, dec (see pics. 8–9), sc in next 18 sts, dec (see pics. 10–11) [20]
 
-**ROW 21**: ch 1, *turn the detail*, sc in next 20 st \[20\] *(pic.12)*  
+Row 21: Ch 1, turn, sc in each st across [20] (see pic. 12)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/04.jpg)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/05.jpg)
 
-**ROW 22a**: ch 1, *turn the detail*, dec, sc in next 5 st, *do not finish this row* \[6\] *(pic.13)*
+## Body – Top Shaping
 
-**ROW 23a**: ch 1 *(pic.14)*, *turn the detail*, dec, sc in next 4 st \[5\] *(pic.15)*  
+The top of the body is split into two parts. Each part is worked over 7 stitches, and the 6 stitches in the middle stay unworked.
+
+### First side
+
+Row 22a: Ch 1, turn, dec, sc in next 5 sts [6]. Leave the remaining sts unworked (see pic. 13)
+
+Row 23a: Ch 1 (see pic. 14), turn, dec, sc in next 4 sts [5] (see pic. 15)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/06.jpg)
 
-**ROW 24a**: ch 1, *turn the detail*, dec, sc in next 3 st \[4\]
+Row 24a: Ch 1, turn, dec, sc in next 3 sts [4]
 
-**ROW 25a**: ch 1, *turn the detail*, dec, sc in next 2 st \[3\] *(pic.16)*  
-*Fasten off.*  
+Row 25a: Ch 1, turn, dec, sc in next 2 sts [3] (see pic. 16)
+
+Fasten off.
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/07.jpg)
 
-***Start crochet in the last stitch of row 21, it will be the first stitch now (pic.17-18).***
+### Second side
 
-**ROW 22b**: dec *(pic.19-22)*, sc in next 5 st, *do not finish this row* \[6\] *(pic. 23)*  
+**Tip:** Join the yarn in the last stitch of Row 21 – it is now the first stitch of the row (see pics. 17–18).
+
+Row 22b: Dec (see pics. 19–22), sc in next 5 sts [6]. Leave the remaining sts unworked (see pic. 23)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/08.jpg)
 
-**ROW 23b**: ch 1, *turn the detail*, dec, sc in next 4 st \[5\]
+Row 23b: Ch 1, turn, dec, sc in next 4 sts [5]
 
-**ROW 24b**: ch 1, *turn the detail*, dec, sc in next 3 st \[4\]
+Row 24b: Ch 1, turn, dec, sc in next 3 sts [4]
 
-**ROW 25b**: ch 1, *turn the detail*, dec, sc in next 2 st \[3\] *(pic.24)*  
-*Fasten off.*  
+Row 25b: Ch 1, turn, dec, sc in next 2 sts [3] (see pic. 24)
+
+Fasten off and weave in the yarn ends. Make a second piece the same way (see pic. 25).
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/09.jpg)
 
-Make 2 pc. *(pic.25)*  
+## Joining the Body
 
-Place both details together, matching up all sides.  
-Begin attaching details together with reverse sc around, using cream color yarn. *(pic. 26-34)*  
+*Cream · Stuff*
 
-Stop in the middle of the last side, stuff the detail *(pic.35)*. Continue crochet rsc and close with rsc in first st and fasten off, weave in yarn ends *(pic.36-40)*.  
+Place both pieces together, matching all the edges. With cream yarn, join them with reverse sc all the way around (see pics. 26–34).
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/10.jpg)
 
@@ -129,20 +141,25 @@ Stop in the middle of the last side, stuff the detail *(pic.35)*. Continue croch
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/12.jpg)
 
+**Tip:** Stop halfway along the last side and stuff the body (see pic. 35).
+
+Continue in reverse sc to the end, join with a reverse sc in the first st, fasten off and weave in the yarn ends (see pics. 36–40).
+
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/13.jpg)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/14.jpg)
 
 ## Hat
 
-*Crochet with red yarn.*  
-Ch 25. *(pic.41)*
+*Red · Make 2*
 
-**ROW 1**: *start crochet in the second ch from a hook* *(pic.42)*, sc in next 24 ch \[24\] *(pic.43)*  
+Ch 25 (see pic. 41).
+
+Row 1: Starting in the second ch from the hook (see pic. 42), sc in each of the next 24 ch [24] (see pic. 43)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/15.jpg)
 
-**ROW 2**: ch 1 *(pic.44)*, *turn the detail* *(pic.45-46)*, dec *(pic.47-49)*, sc in next 20 st, dec *(pic.50-53)* \[22\]  
+Row 2: Ch 1 (see pic. 44), turn (see pics. 45–46), dec (see pics. 47–49), sc in next 20 sts, dec (see pics. 50–53) [22]
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/16.jpg)
 
@@ -150,54 +167,59 @@ Ch 25. *(pic.41)*
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/18.jpg)
 
-**ROW 3**: ch 1, *turn the detail*, dec, sc in next 18 st, dec \[20\]
+Row 3: Ch 1, turn, dec, sc in next 18 sts, dec [20]
 
-**ROW 4**: ch 1, *turn the detail*, dec, sc in next 16 st, dec \[18\]
+Row 4: Ch 1, turn, dec, sc in next 16 sts, dec [18]
 
-**ROW 5**: ch 1, *turn the detail*, sc in next 18 st \[18\]
+Row 5: Ch 1, turn, sc in each st across [18]
 
-**ROW 6**: ch 1, *turn the detail*, dec, sc in next 14 st, dec \[16\]
+Row 6: Ch 1, turn, dec, sc in next 14 sts, dec [16]
 
-**ROW 7**: ch 1, *turn the detail*, sc in next 16 st \[16\]
+Row 7: Ch 1, turn, sc in each st across [16]
 
-**ROW 8**: ch 1, *turn the detail*, dec, sc in next 12 st, dec \[14\]
+Row 8: Ch 1, turn, dec, sc in next 12 sts, dec [14]
 
-**ROW 9**: ch 1, *turn the detail*, sc in next 14 st \[14\]
+Row 9: Ch 1, turn, sc in each st across [14]
 
-**ROW 10**: ch 1, *turn the detail*, dec, sc in next 10 st, dec \[12\]
+Row 10: Ch 1, turn, dec, sc in next 10 sts, dec [12]
 
-**ROW 11**: ch 1, *turn the detail*, sc in next 12 st \[12\]
+Row 11: Ch 1, turn, sc in each st across [12]
 
-**ROW 12**: ch 1, *turn the detail*, dec, sc in next 8 st, dec \[10\]  
+Row 12: Ch 1, turn, dec, sc in next 8 sts, dec [10]
 
-**ROW 13**: ch 1, *turn the detail*, sc in next 10 st \[10\]
+Row 13: Ch 1, turn, sc in each st across [10]
 
-**ROW 14**: ch 1, *turn the detail*, dec, sc in next 6 st, dec \[8\]
+Row 14: Ch 1, turn, dec, sc in next 6 sts, dec [8]
 
-**ROW 15**: ch 1, *turn the detail*, sc in next 8 st \[8\]
+Row 15: Ch 1, turn, sc in each st across [8]
 
-**ROW 16**: ch 1, *turn the detail*, dec, sc in next 4 st, dec \[6\]
+Row 16: Ch 1, turn, dec, sc in next 4 sts, dec [6]
 
-**ROW 17**: ch 1, *turn the detail*, sc in next 6 st \[6\]
+Row 17: Ch 1, turn, sc in each st across [6]
 
-**ROW 18**: ch 1, *turn the detail*, dec, sc in next 2 st, dec \[4\]
+Row 18: Ch 1, turn, dec, sc in next 2 sts, dec [4]
 
-**ROW 19**: ch 1, *turn the detail*, sc in next 4 st \[4\]  
+Row 19: Ch 1, turn, sc in each st across [4] (see pic. 54)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/19.jpg)
 
-**ROW 20**: ch 4 *(pic.55)*, *turn the detail* *(pic.56)*, *start crochet in the second ch from a hook* *(pic.57)*, sc in next 3 ch, *continue crochet in stitches of row 19*, sc in next 2 st, dec \[6\] *(pic.58)*  
+Row 20: Ch 4 (see pic. 55), turn (see pic. 56). Starting in the second ch from the hook (see pic. 57), sc in each of the next 3 ch, then continue in the sts of Row 19: sc in next 2 sts, dec [6] (see pic. 58)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/20.jpg)
 
-**ROW 21**: ch 1, *turn the detail*, dec, sc in next 3 st, inc in next st \[6\] *(pic.59)*  
-*Fasten off.*  
-Make 2 pc. *(pic.60)*  
+Row 21: Ch 1, turn, dec, sc in next 3 sts, inc [6] (see pic. 59)
+
+Fasten off and weave in the yarn ends. Make a second piece the same way (see pic. 60).
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/21.jpg)
 
-Place both details together, matching up all sides.  
-Attach details together with reverse sc around, using cream color yarn for the gnome with a grey body, using red yarn for the gnome with a red body *(pic.61-78)*. *Weave in yarn ends.*  
+## Joining the Hat
+
+*Cream or red*
+
+Place both pieces together, matching all the edges. Join them with reverse sc along the sides and around the tip (see pics. 61–74). Keep the bottom of the hat open: work reverse sc around the opening through one layer only (see pics. 75–76). Fasten off and weave in the yarn ends (see pics. 77–78).
+
+**Note:** Use cream yarn for a gnome with a grey body, and red yarn for a gnome with a red body.
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/22.jpg)
 
@@ -213,25 +235,25 @@ Attach details together with reverse sc around, using cream color yarn for the g
 
 ## Nose
 
-*Crochet with yellow yarn.*  
-Ch 4.
+*Yellow · Stuff*
 
-**RND 1**: *start crochet in a second ch from a hook* *(pic. 79)*, sc in next 2 ch *(pic.80)*, 3 sc in next ch *(pic.81)*, *continue crochet on the other side of foundation chains* *(pic.82)*, sc in next st, 2 sc in next st \[8\] *(pic.83)*  
+Ch 4. The nose is worked in continuous rounds – don’t join the rounds and don’t ch 1 at the start of a round.
+
+Rnd 1: Starting in the second ch from the hook (see pic. 79), sc in next 2 ch (see pic. 80), 3 sc in the last ch (see pic. 81). Continue along the other side of the foundation chain (see pic. 82): sc in next st, 2 sc in next st [8] (see pic. 83)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/28.jpg)
 
-**RND 2**: inc in next st, sc in next 2 st, inc in next 2 st, sc in next 2 st, inc in next st \[12\] *(pic.84)*
+Rnd 2: Inc, sc in next 2 sts, inc 2 times, sc in next 2 sts, inc [12] (see pic. 84)
 
-**RND 3**: sc in next 12 st \[12\] *(pic.85-86)*  
+Rnd 3: Sc in each st around [12] (see pics. 85–86)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/29.jpg)
 
-**RND 4**: dec, sc in next 2 st, dec 2 times, sc in next 2 st, dec \[8\]  
-*Stuff the detail*. *(pic.87)*
+Rnd 4: Dec, sc in next 2 sts, dec 2 times, sc in next 2 sts, dec [8]. Stuff the nose (see pic. 87)
 
-**RND 5**: dec 4 times \[4\] *(pic.88)*  
-*Fasten off, leave a long tail for sewing.*  
-Then sew the nose between rounds 12-15 of the body. *(pic.89-90)*  
+Rnd 5: Dec 4 times [4] (see pic. 88)
+
+Fasten off, leaving a long tail for sewing. Sew the nose to the body between Rows 12 and 15 (see pics. 89–90).
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/30.jpg)
 
@@ -239,42 +261,32 @@ Then sew the nose between rounds 12-15 of the body. *(pic.89-90)*
 
 ## Beard
 
-*Crochet with cream yarn.*  
-For the beard, we will be branching off in chains to create beard strands.  
-**STRAND 1-36**: ch 11, *start crochet in the second ch from a hook*, sl st in next 10 ch (pic.91-97)  
+*Cream*
+
+The beard is one long piece of curly strands. Each strand is made by chaining and then working slip stitches back along the chain.
+
+Strands 1–36: \*Ch 11. Starting in the second ch from the hook, sl st in each of the next 10 ch. Repeat from \* 35 more times – 36 strands in total (see pics. 91–97)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/32.jpg)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/33.jpg)
 
-Then sew the beard to the body. *(pic.98-103)*  
+Fasten off, leaving a long tail for sewing. Sew the beard to the body under the nose (see pics. 98–103).
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/34.jpg)
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/35.jpg)
 
-Now sew the hat. *(pic.104-105)*  
+## Finishing
+
+Put the hat on the gnome and sew it to the body (see pics. 104–105).
 
 ![](/images/patterns/christmas-tree-ornament-crochet-gnome/36.jpg)
 
----
+## Your ornament is ready!
 
-Share your finished toys on Instagram with **#knittedstorybears** or tag me **@knittedstorybears**  
-If you have any questions feel free to ask in comments or contact form below.  
-<a id="docs-internal-guid-2dcfbea2-7fff-5e15-8bce-84963ca890af"></a>  
+Merry crocheting! Thank you so much for choosing this pattern – I hope you enjoy making it.
 
----
+**Share your creations:** I love seeing your finished toys! Share your work in progress and finished gnomes on Instagram with **#knittedstorybears** and tag **@knittedstorybears**, or add a project on Ravelry: [ravelry.com/designers/vira-velmozhna](https://www.ravelry.com/designers/vira-velmozhna)
 
-**My links:**
-
-FREE PATTERNS ↠ [all free patterns](/)  
-
-INSTAGRAM ↠ [https://www.instagram.com/knittedstorybears/](https://www.instagram.com/knittedstorybears/)  
-FACEBOOK ↠ [https://www.facebook.com/knittedstorybears](https://www.facebook.com/knittedstorybears)  
-
-RAVELRY ↠ [https://www.ravelry.com/designers/vira-velmozhna](https://www.ravelry.com/designers/vira-velmozhna)  
-
-YOUTUBE ↠ [https://www.youtube.com/channel/UCVf-I2z0TVqyTv17T2XSvZw?view\_as=subscriber](https://www.youtube.com/channel/UCVf-I2z0TVqyTv17T2XSvZw?view_as=subscriber)  
-<a id="docs-internal-guid-2dcfbea2-7fff-5e15-8bce-84963ca890af"></a>  
-
----
+**Questions?** If you have any questions about the pattern, email me at [vira@knittedstorybears.com](mailto:vira@knittedstorybears.com).
