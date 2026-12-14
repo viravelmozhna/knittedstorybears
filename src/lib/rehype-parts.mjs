@@ -1,7 +1,8 @@
 // Adds a "Jump to a part" menu to every pattern.
 // Posts that already have a "Go to the:" link list keep its hand-picked parts:
 // the first list becomes the menu, the copies after each section become a small
-// "↑ All parts" link. Other posts get a menu built from their section titles.
+// "↑ All parts" link. Other posts get a menu built from their section titles,
+// with an "↑ All parts" link at the end of each part.
 const isBlank = (n) => n.type === 'text' && !n.value.replace(/[|\s]/g, '');
 const textOf = (n) => (n.type === 'text' ? n.value : (n.children ?? []).map(textOf).join(''));
 
@@ -29,6 +30,9 @@ const slug = (t) =>
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/(^-|-$)/g, '');
 
+const backLink = () =>
+  el('p', { className: ['parts-back'] }, [el('a', { href: '#parts' }, [text('↑ All parts')])]);
+
 function menu(items) {
   return el('nav', { className: ['parts'], id: 'parts', ariaLabel: 'Parts of this pattern' }, [
     el('p', { className: ['parts-label'] }, [text('Jump to a part')]),
@@ -48,7 +52,20 @@ function menuFromHeadings(tree) {
   if (parts.length < 2) return;
   for (const h of parts) h.properties.id ||= slug(textOf(h));
   const items = parts.map((h) => ({ href: `#${h.properties.id}`, label: textOf(h).replace(/\s+/g, ' ').trim() }));
-  tree.children.splice(tree.children.indexOf(parts[0]), 0, menu(items));
+  // Each part ends where the next "##" title starts (or the post ends).
+  const isH2 = (n) => n.type === 'element' && n.tagName === 'h2';
+  const out = [];
+  let inPart = false;
+  for (const node of tree.children) {
+    if (isH2(node)) {
+      if (inPart) out.push(backLink());
+      inPart = parts.includes(node);
+      if (node === parts[0]) out.push(menu(items));
+    }
+    out.push(node);
+  }
+  if (inPart) out.push(backLink());
+  tree.children = out;
 }
 
 export default function rehypeParts() {
@@ -76,7 +93,7 @@ export default function rehypeParts() {
           menu(links.map((a) => ({ href: a.properties.href, label: textOf(a).replace(/\s+/g, ' ').trim() }))),
         );
       } else {
-        out.push(el('p', { className: ['parts-back'] }, [el('a', { href: '#parts' }, [text('↑ All parts')])]));
+        out.push(backLink());
       }
       i = j;
     }
