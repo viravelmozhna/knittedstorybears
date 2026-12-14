@@ -40,6 +40,7 @@ time: 4 hours
 materials:
   - Safety eyes
   - Stuffing
+featured: true            # put it in the big spot on the home page (one at a time)
 draft: true               # hide it until it's ready
 ---
 
