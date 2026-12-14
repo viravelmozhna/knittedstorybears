@@ -10,7 +10,9 @@ import { SITE, ETSY_SHOP_URL } from '../site.config';
 import { SHOP_PATTERNS } from '../data/shop';
 
 const patterns = await getPatterns();
-const [featured, ...rest] = patterns;
+// The pattern marked `featured: true` gets the big spot; otherwise the newest one.
+const featured = patterns.find((p) => p.data.featured) ?? patterns[0];
+const rest = patterns.filter((p) => p !== featured);
 const latest = rest.slice(0, SITE.postsPerPageOnHome);
 // Seasonal band near the top: the Christmas ornaments get a lot of searches in
 // November and December. Move it lower (or delete it) after the holidays.

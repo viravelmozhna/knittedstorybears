@@ -10,6 +10,7 @@ pinImage: "/images/patterns/christmas-tree-ornament-crochet-gnome/37.jpg"
 pdfUrl: "https://www.etsy.com/de-en/listing/4639871873/christmas-gnome-crochet-pattern"
 tags: ["Christmas tree ornaments","Crochet gnome","Crochet patterns"]
 difficulty: easy
+featured: true
 yarn: "Sport weight in grey (body, or red – your choice), red (hat), cream (edging, beard) and yellow (nose)"
 yarnNote: "I used Yarn and Colors Must-Have in Shark Grey, Pepper, Cream and Sunflower."
 hook: "2.0 mm"

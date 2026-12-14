@@ -29,6 +29,9 @@ const patterns = defineCollection({
     finishedSize: z.string().optional(),
     time: z.string().optional(),
     materials: z.array(z.string()).default([]),
+    // Show this pattern in the big "Featured pattern" spot on the home page.
+    // Only one pattern should have it; without one, the newest pattern is featured.
+    featured: z.boolean().default(false),
     draft: z.boolean().default(false),
     // Marks the example posts; the Blogger import removes them.
     sample: z.boolean().default(false),
