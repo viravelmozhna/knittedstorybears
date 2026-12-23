@@ -134,7 +134,9 @@ Don't fasten off.
 
 Rnd 1: Ch 1, sc around the edge of the rectangle: 11 sc across Row 7, 7 sc along the row ends, 11 sc in the free loops of the foundation chain, 7 sc along the other row ends [36]
 
-Rnds 2–8: Sc in each st around [36] – 7 rnds
+Rnd 2: In BLO, sc in each st around [36]. This makes a sharp bottom edge.
+
+Rnds 3–8: Sc in each st around [36] – 6 rnds
 
 **Top**
 
@@ -142,7 +144,7 @@ Make a second rectangle like the bottom and fasten off. Place it on the walls wi
 
 ## Sheep – head
 
-*Grey with a white top · Stuff*
+*Grey with a white fluffy top · Stuff*
 
 **Bottom (grey)**
 
@@ -152,15 +154,21 @@ Row 1: Starting in the second ch from the hook, sc in each ch across [6]
 
 Rows 2–6: Ch 1, turn, sc in each st across [6] – 5 rows
 
-**Walls (grey)**
+**Walls (grey, then white)**
 
 Rnd 1: Ch 1, sc around the edge, 6 sc on each side [24]
 
-Rnds 2–5: Sc in each st around [24] – 4 rnds
+Rnd 2: In BLO, sc in each st around [24]
+
+Rnds 3–4: Sc in each st around [24] – 2 rnds
+
+Change to the white fluffy yarn in the last st of Rnd 4.
+
+Rnd 5: Sc in each st around [24]. This is the woolly forehead.
 
 **Top (white)**
 
-Make a 6 × 6 square in the white yarn like the bottom, and join it the same way as the body's top. Stuff before you close it.
+Make a 6 × 6 square in the white fluffy yarn like the bottom, and join it the same way as the body's top. Stuff before you close it.
 
 **Face:** Embroider two small black eyes in Rnd 4, about 3 sts apart, and a small red mouth in Rnd 2 between them.
 
@@ -176,7 +184,9 @@ Rows 2–3: Ch 1, turn, sc in each st across [3] – 2 rows
 
 Rnd 1: Ch 1, sc around the edge, 3 sc on each side [12]
 
-Rnds 2–4: Sc in each st around [12] – 3 rnds
+Rnd 2: In BLO, sc in each st around [12]
+
+Rnds 3–4: Sc in each st around [12] – 2 rnds
 
 Fasten off, leaving a long tail for sewing. Stuff lightly and leave the top open.
 
