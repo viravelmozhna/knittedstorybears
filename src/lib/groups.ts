@@ -51,7 +51,7 @@ export const GROUPS = [
   {
     slug: 'little-friends',
     name: 'Little friends',
-    description: 'Cuddly amigurumi friends: bears, a moose, a llama, an elf doll and more.',
+    description: 'Cuddly amigurumi friends: bears, a moose, a llama, an elf doll, a blocky sheep and more.',
     cover: 'moose-crochet-amigurumi',
     patterns: [
       'crochet-teddy-bear',
@@ -64,6 +64,7 @@ export const GROUPS = [
       'amigurumi-crochet-bull',
       'amigurumi-crochet-dragon',
       'the-needle-felted-details-for-a-crochet-teddy-bear-video-tutorial',
+      'grass-block-candy-jar-cover-sheep',
     ],
   },
 ] as const;
