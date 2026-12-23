@@ -29,6 +29,10 @@ The cover fits a jar opening of about 10 cm (4 in). I'll show you how to make it
 
 ![](/images/patterns/grass-block-candy-jar-cover-sheep/02.jpg)
 
+![](/images/patterns/grass-block-candy-jar-cover-sheep/03.jpg)
+
+![](/images/patterns/grass-block-candy-jar-cover-sheep/04.jpg)
+
 ## Abbreviations
 
 *This pattern is written in English using US crochet terms.*
@@ -196,10 +200,6 @@ Fasten off, leaving a long tail for sewing. Stuff lightly and leave the top open
 2. Sew the head to one short end of the body, with its bottom about 1 cm above the bottom of the body, so it sticks out a little at the front.
 3. Sew the sheep to the middle of the jar cover through the bottoms of the legs, going through the top layer only. Add a few stitches under the body too, so the sheep doesn't wobble.
 4. Fill the jar with sweets, put the cover on, pull the ribbon tight below the rim of the jar and tie a bow.
-
-![](/images/patterns/grass-block-candy-jar-cover-sheep/03.jpg)
-
-![](/images/patterns/grass-block-candy-jar-cover-sheep/04.jpg)
 
 ## Your candy jar is ready!
 
