@@ -4,7 +4,7 @@
 # relabel.sh rewords the widget's sign-in text (see the script).
 # To update: bump the tag (check the release notes first), then
 #   docker compose build --pull && docker compose up -d
-FROM umputun/remark42:v1.17.1
+FROM umputun/remark42:v1.19.0
 
 WORKDIR /srv
 ENV REMARK_URL=https://comments.knittedstorybears.com \
