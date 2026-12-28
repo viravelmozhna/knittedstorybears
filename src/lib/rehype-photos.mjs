@@ -1,6 +1,8 @@
 // Markdown post-processing for pattern posts:
 // - runs of photos (consecutive image-only paragraphs) become a grid, like the
 //   side-by-side step photos on the old blog
+// - wide strips (several step photos in one picture) get the class "strip", so
+//   they fill the whole width instead of one grid column
 // - every image lazy-loads, with its width and height filled in so the page
 //   doesn't jump as photos arrive (which also keeps "Jump to a part" accurate)
 import path from 'node:path';
@@ -15,6 +17,8 @@ async function sizeOf(src) {
   }
   return sizes.get(src);
 }
+
+const STRIP_RATIO = 2.2;
 
 const isBlank = (n) => n.type === 'text' && !n.value.trim();
 const isImg = (n) => n.type === 'element' && n.tagName === 'img';
@@ -76,6 +80,7 @@ export default function rehypePhotos() {
         if (meta?.width && meta?.height) {
           n.properties.width = meta.width;
           n.properties.height = meta.height;
+          if (meta.width / meta.height >= STRIP_RATIO) n.properties.className = ['strip'];
         }
       }),
     );
