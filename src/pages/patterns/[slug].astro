@@ -771,6 +771,10 @@ const jsonLd = {
     margin: 0;
     width: 100%;
   }
+  /* A strip already holds several step photos, so it takes the full width. */
+  .prose :global(.photos .strip) {
+    grid-column: 1 / -1;
+  }
   .prose :global(img) {
     cursor: zoom-in;
   }
@@ -946,6 +950,9 @@ const jsonLd = {
     }
     .prose :global(.photos img) {
       max-width: 100%;
+    }
+    .prose :global(.photos .strip) {
+      grid-column: span 2;
     }
   }
 </style>
