@@ -10,7 +10,7 @@ services:
     # time so it can run locked down (below), with the widget reworded by
     # relabel.sh.
     build: .
-    image: remark42-knittedstorybears:v1.17.1
+    image: remark42-knittedstorybears:v1.19.0
     pull_policy: build
     container_name: remark42
     restart: always
@@ -42,6 +42,9 @@ services:
       - SECRET=${REMARK42_SECRET:?set REMARK42_SECRET in .env}
       # Readers can comment with just a name — no account needed.
       - AUTH_ANON=true
+      # Since v1.19 comments with links wait for an admin's approval by default.
+      # There is no moderator login here, so nobody would see or approve them.
+      - PREMODERATION=none
       # Only the blog may embed the comment widget.
       - ALLOWED_HOSTS='self',https://www.knittedstorybears.com
       # Caddy reaches the container through Docker's port proxy, so requests
