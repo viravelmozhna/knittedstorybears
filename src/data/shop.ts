@@ -18,6 +18,13 @@ export interface ShopPattern {
 
 export const SHOP_PATTERNS: ShopPattern[] = [
   {
+    title: 'Herbert the Unicorn',
+    description: 'A sleepy unicorn with a long, thick mane, a fluffy tail and a horn wrapped in gold thread.',
+    cover: '/images/shop/unicorn.jpg',
+    difficulty: 'advanced',
+    url: 'https://www.etsy.com/de-en/listing/4650306161',
+  },
+  {
     title: 'Seagull with Lifebuoy',
     description: 'A cheerful seagull with his own striped lifebuoy — a nautical toy for beach lovers.',
     cover: '/images/shop/seagull.jpg',
