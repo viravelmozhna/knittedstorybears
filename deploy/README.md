@@ -127,6 +127,17 @@ The form at `/contact/` posts to `/api/contact`, which Caddy forwards to a small
 3. Make sure `/etc/caddy/Caddyfile` has the `handle /api/contact` block from [`Caddyfile`](Caddyfile), then `sudo systemctl reload caddy`.
 4. Send yourself a test message from the form. If nothing arrives, temporarily comment out `logging: driver: none` in `docker-compose.yml`, run `docker compose up -d` and check `docker logs contact`.
 
+### Spam protection
+
+The form has a hidden field that only bots fill in, and a one-time token that the page fetches with JavaScript. The mail handler refuses messages that have no valid token or that are sent within 3 seconds of opening the page. Nothing about the visitor is stored for this.
+
+To update the mail handler after changing `server.mjs`, first deploy the site (`npm run deploy`), so the page already sends the token. Then copy the file and rebuild:
+
+```bash
+scp deploy/contact/server.mjs you@your-server:/opt/contact/
+ssh you@your-server "cd /opt/contact && docker compose up -d --build"
+```
+
 ## 5. Retire the Blogger blog
 
 Once the new site is live, go to Blogger → Settings:
