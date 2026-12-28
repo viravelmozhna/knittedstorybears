@@ -30,6 +30,14 @@ import { SITE } from '../../site.config';
         <div class="hp" aria-hidden="true">
           <label>Website <input name="website" tabindex="-1" autocomplete="off" /></label>
         </div>
+        <!-- Filled in by the script below; the server refuses messages without it. -->
+        <input type="hidden" name="token" />
+        <noscript>
+          <p class="alert">
+            This form needs JavaScript to keep out spam. You can also email me: the address is in the
+            <a href="/impressum/">Impressum</a>.
+          </p>
+        </noscript>
         <p class="note">
           I use your name, email and message only to answer you. See the <a href="/privacy/">privacy policy</a>.
         </p>
@@ -43,6 +51,8 @@ import { SITE } from '../../site.config';
   const messages: Record<string, string> = {
     invalid: 'Please fill in your name, a valid email address and a message.',
     limit: "You've sent several messages in a short time. Please try again later.",
+    check:
+      "Your message wasn't sent because the spam check didn't go through. Please go back, wait a few seconds and send it again.",
     send: "Sorry, your message couldn't be sent. Please try again later.",
   };
   const code = new URLSearchParams(location.search).get('error');
@@ -51,6 +61,18 @@ import { SITE } from '../../site.config';
     box.textContent = messages[code] ?? messages.send;
     box.hidden = false;
   }
+
+  // Get a fresh spam-check token whenever the page is shown, including when
+  // someone comes back to it with the Back button.
+  const token = document.querySelector<HTMLInputElement>('input[name="token"]');
+  addEventListener('pageshow', async () => {
+    try {
+      const res = await fetch('/api/contact', { cache: 'no-store' });
+      if (res.ok && token) token.value = await res.text();
+    } catch {
+      // The server answers with the "check" message if the token is missing.
+    }
+  });
 </script>
 
 <style>
