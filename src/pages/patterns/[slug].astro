@@ -112,12 +112,24 @@ const jsonLd = {
               </a>
             )
           }
+          {
+            d.pdfFile && (
+              <a class="btn" href={d.pdfFile} download>
+                <Icon name="download" size={18} /> Download PDF
+              </a>
+            )
+          }
         </div>
         {
           d.pdfUrl && (
             <p class="pdf-note no-print">
               The pattern is free right here. Prefer paper? The PDF is a printable copy you can keep.
             </p>
+          )
+        }
+        {
+          d.pdfFile && (
+            <p class="pdf-note no-print">The PDF is free too: a printable copy of this pattern you can keep.</p>
           )
         }
 

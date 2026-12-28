@@ -6,6 +6,7 @@ date: 2026-12-23
 cover: "/images/patterns/grass-block-candy-jar-cover-sheep/01.jpg"
 coverAlt: "Crocheted pixel grass block jar cover with a blocky sheep on a glass jar of sweets"
 pinImage: "/images/patterns/grass-block-candy-jar-cover-sheep/02.jpg"
+pdfFile: "/pdfs/Grass-Block-Candy-Jar-with-Sheep-Crochet-Pattern-KnittedStoryBears.pdf"
 tags: ["Amigurumi patterns","Crochet sheep","Crochet patterns"]
 difficulty: intermediate
 yarn: "Cotton (57.5 m / 25 g) in grass green, dark green, brown, cream and grey; a fluffy DK yarn in white for the sheep"

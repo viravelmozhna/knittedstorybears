@@ -18,6 +18,8 @@ const patterns = defineCollection({
     pinImage: z.string().optional(),
     // Shop listing for a printable PDF of this pattern; adds a "Buy the PDF" button.
     pdfUrl: z.string().url().optional(),
+    // Free PDF kept in public/pdfs/; adds a "Download PDF" button instead.
+    pdfFile: z.string().startsWith('/pdfs/').optional(),
     tags: z.array(z.string()).default([]),
     // Every pattern shows its skill level on its card and page.
     difficulty: z.enum(['beginner', 'easy', 'intermediate', 'advanced']),
